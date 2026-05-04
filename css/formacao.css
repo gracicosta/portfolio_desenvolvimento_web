@@ -116,3 +116,68 @@ footer {
     justify-content: center;
     align-items: center;
 }
+
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+    }
+
+    header {
+        height: auto;
+        padding: 1rem 0;
+    }
+
+    header .list-nav {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    section {
+        flex-direction: column;
+        width: 100%;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    header .list-nav {
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .list-nav a {
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 1.5rem 1rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    article {
+        padding: 1rem;
+    }
+
+    article p:nth-of-type(2) {
+        font-size: 13px;
+    }
+
+    footer {
+        height: auto;
+        padding: 1rem;
+        text-align: center;
+        gap: 0.3rem;
+    }
+}

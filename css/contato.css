@@ -255,3 +255,75 @@ footer {
     justify-content: center;
     align-items: center;
 }
+
+
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+    }
+
+    header {
+        height: auto;
+        padding: 1rem 0;
+    }
+
+    header .list-nav {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .section-form {
+        width: 70%;
+    }
+}
+
+@media (max-width: 600px) {
+    header .list-nav {
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .list-nav a {
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 1.5rem 2rem;
+        gap: 1.5rem;
+    }
+
+    .header-main p {
+        font-size: 11px;
+        align-items: flex-start;
+    }
+
+    .section-form {
+        width: 100%;
+    }
+
+    .form-card {
+        padding: 1.2rem;
+    }
+
+    input,
+    textarea {
+        font-size: 13px;
+        padding: 12px 14px;
+    }
+
+    [role="alert"] {
+        font-size: 12px;
+        align-items: flex-start;
+    }
+
+    footer {
+        height: auto;
+        padding: 1rem;
+        text-align: center;
+        gap: 0.3rem;
+    }
+}

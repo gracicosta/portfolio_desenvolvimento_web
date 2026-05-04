@@ -218,3 +218,83 @@ footer {
     justify-content: center;
     align-items: center;
 }
+
+
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+    }
+
+    header {
+        height: auto;
+        padding: 1rem 0;
+    }
+
+    header .list-nav {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+        padding: 0 1rem;
+    }
+
+    .container-info {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+        line-height: 3.2rem;
+    }
+
+    .profile-skills ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header .list-nav {
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .list-nav a {
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 1.5rem 1rem;
+    }
+
+    .main-image img {
+        width: 220px;
+        padding: 0.7rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+        line-height: 2.4rem;
+        letter-spacing: 2px;
+    }
+
+    .profile-hobbies p,
+    .profile-about p {
+        font-size: 14px;
+    }
+
+    footer {
+        height: auto;
+        padding: 1rem;
+        text-align: center;
+        gap: 0.3rem;
+    }
+}
