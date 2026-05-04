@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gracielle Costa de Deus">
+    <meta name="description" content="Projeto desenvolvido na aula de desenvolvimento web na faculdade Uninter">
+    <title>Portfólio Gracielle Costa</title>
+
+    <link rel="stylesheet" href="./css/contato.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-header">
+            <ul class="list-nav">
+                <li><a href="index.html" target="_parent">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="header-main">
+            <h2>Vamos <em>conversar</em></h2>
+            <p>Tem um projeto em mente? Me mande uma mensagem e responderei em breve.</p>
+        </section>
+
+        <section class="section-form">
+            <h2>Formulário de contato</h2>
+
+            <div class="form-card">
+                <div class="success" id="banner-success" role="alert">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                    <circle cx="8" cy="8" r="7.5" stroke="currentColor" stroke-opacity=".4"/>
+                    <path d="M4.5 8l2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                        Mensagem enviada com sucesso! Entrarei em contato em breve.
+                </div>
+
+                <div id="banner-error" class="error" role="alert">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+                    <circle cx="8" cy="8" r="7.5" stroke="currentColor" stroke-opacity=".4"/>
+                    <path d="M8 4.5v4M8 11v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span id="banner-error-text"></span>
+                </div>
+                
+                <form id="contact-form" onsubmit="handleSubmit(event)">
+
+                    <fieldset>
+                        <legend class="data-contact">Dados para contato</legend>
+
+                        <div class="field-group">
+                            <label for="name">
+                                Nome <abbr title="Campo obrigatório">*</abbr>
+                            </label>
+                            <input type="text" id="name" name="name" placeholder="Nome completo" autocomplete="name" required >
+                            <p id="name-error" class="field-error"></p>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="email">
+                                E-mail <abbr title="Campo obrigatório">*</abbr>
+                            </label>
+                            <input type="email" name="email" id="email" autocomplete="email" placeholder="usuario@dominio.com" required >
+                            <p id="email-error" class="field-error"></p>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="message">
+                                Mensagem <abbr title="Campo obrigatório">*</abbr>
+                            </label>
+                            <textarea id="message" name="message" placeholder="Conte um pouco sobre seu projeto ou ideia..." rows="5" required></textarea>
+                            <p id="message-error" class="field-error"></p>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" id="submit-btn" class="btn-submit">
+                        <span class="btn-text">Enviar mensagem</span>
+                    </button>
+
+                    <p class="form-footer">
+                        <small>
+                        Campos marcados com <abbr title="obrigatório">*</abbr> são obrigatórios.
+                        </small>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>Projeto desenvolvido para aula de desenvolvimento web na Uninter ❤️</p>
+        <p>Desenvolvido por Gracielle Costa</p>
+    </footer>
+    
+    <script src="js/contato.js"></script>
+</body>
+</html>
