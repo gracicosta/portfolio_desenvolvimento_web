@@ -1,6 +1,6 @@
 // Javascript da página contato
 function handleSubmit(event) {
-    event.preventDefault();
+    event.preventDefault(); // Serve para cancelar o comportamento padrão que o navegador executaria automaticamente ao ocorrer um evento.
 
     const form = document.getElementById("contact-form");
 
